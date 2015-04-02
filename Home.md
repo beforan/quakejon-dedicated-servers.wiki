@@ -5,7 +5,7 @@ Welcome to the quakejon-dedicated-servers wiki!
 ### General
 
 #### Windows
-* [ ] Convert Batch to Powershell
+* [x] Convert Batch to Powershell
 * [ ] Use JSON config
 * [ ] Refactor to use common scripts where possible
   * `steamcmd` updates
