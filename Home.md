@@ -29,3 +29,4 @@ Welcome to the quakejon-dedicated-servers wiki!
     * [ ] Insurgency (is this Source?)
 * Other
   * [ ] Unreal Tournament GOTY
+  * [ ] Natural Selection 2
