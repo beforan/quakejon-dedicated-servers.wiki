@@ -25,8 +25,7 @@ Welcome to the quakejon-dedicated-servers wiki!
 ### Servers
 * SteamCMD
   * Source Dedicated Server
-  * Other
-    * [ ] Insurgency (is this Source?)
+    * [ ] Insurgency
 * Other
   * [ ] Unreal Tournament GOTY
   * [ ] Natural Selection 2
